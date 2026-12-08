@@ -43,3 +43,14 @@ def calc_score(score_list):
     avg_score = round(sum(score_list) / len(score_list), 1)
     return max_score, min_score, avg_score
 print(calc_score([1,2,3,4,5]))
+# 位置参数在前，关键词参数在后
+# 不定长位置参数会封装到一个元组中
+# 不定长关键字参数会封装到一个字典中
+
+out_line1 = lambda : print("-------------------")
+
+out_line1()
+
+data_list =  ["c++","c","java","javascript","python","typescript","go","c#","php","rust"]
+data_list.sort(key = lambda item: len(item), reverse = False)
+print(data_list)

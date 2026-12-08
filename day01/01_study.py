@@ -157,7 +157,7 @@ while True:
         case "4":
 
             for goods_name in shopping_cart:
-                print(f"商品名：{goods_name}，商品价格：{shopping_cart[goods_name]["goods_price"]}, 商品数量{shopping_cart[goods_name]["goods_num"]}，总价：{shopping_cart[goods_name]["total_price"]}")
+                print(f"商品名：{goods_name}，商品价格：{shopping_cart[goods_name]["price"]}, 商品数量{shopping_cart[goods_name]["num"]}，总价：{shopping_cart[goods_name]["total_price"]}")
         case "5":
             break
         case _:
